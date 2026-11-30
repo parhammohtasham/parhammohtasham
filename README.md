@@ -41,8 +41,6 @@
 - 🔐 Working on infrastructure security, SSH access management, secrets management, reverse proxies, and TLS.
 - 🖥️ Building on-premises virtualization environments using **Proxmox VE and KVM/QEMU**.
 - 🐍 Former Backend Developer with hands-on experience in **Python, FastAPI, and PostgreSQL**.
-- 🌍 Open to remote opportunities and relocation.
-
 ---
 
 ## 🛠️ Technical Skills
